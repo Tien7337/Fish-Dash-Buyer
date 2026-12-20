@@ -1,0 +1,8 @@
+# LGSMP FishBuyer - per-fish item rewards; no Vault or virtual money.
+# Each fish gets its own amount and payment material automatically on first enable.
+# Edit prices.<rarity>.<fish-id>.amount and .material for individual fish.
+# Supported examples: IRON_INGOT, GOLD_INGOT, DIAMOND.
+prices: {}
+
+# Citizens NPC IDs are managed by /fishbuyer bind <npcId>.
+buyer-npcs: []

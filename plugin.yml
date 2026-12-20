@@ -1,0 +1,15 @@
+name: LGSMPFishBuyer
+version: 1.0.0
+main: vn.lgsmp.fishbuyer.FishBuyerPlugin
+api-version: '1.21'
+authors: [LGSMP]
+softdepend: [EvenMoreFish, Citizens]
+commands:
+  fishbuyer:
+    description: Manage the LGSMP EvenMoreFish buyer NPC
+    usage: /fishbuyer <bind|unbind|reload|help>
+    permission: fishbuyer.admin
+permissions:
+  fishbuyer.admin:
+    description: Allows managing the fish buyer NPC
+    default: op
